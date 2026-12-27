@@ -1,0 +1,15 @@
+{
+  "market": "HCM",
+  "method": "local_median",
+  "work": [
+    {"item": "floor_tile_removal", "area_m2": 60},
+    {"item": "interior_plaster", "area_m2": 90},
+    {"item": "drop_ceiling", "area_m2": 45}
+  ],
+  "design": {
+    "source_id": "VN24",
+    "service": "interior",
+    "variant": "apartment",
+    "area_m2": 60
+  }
+}
