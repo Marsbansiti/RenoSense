@@ -1,0 +1,1346 @@
+{
+  "rows": 143,
+  "sources": 18,
+  "overall": {
+    "ridge": {
+      "mae_vnd_m2": 21848,
+      "median_ape_pct": 10.34,
+      "wape_pct": 13.06
+    },
+    "local_median": {
+      "mae_vnd_m2": 19892,
+      "median_ape_pct": 10.13,
+      "wape_pct": 11.89
+    },
+    "national_task_median": {
+      "mae_vnd_m2": 62740,
+      "median_ape_pct": 26.45,
+      "wape_pct": 37.49
+    }
+  },
+  "by_market": {
+    "HN": {
+      "ridge": {
+        "mae_vnd_m2": 32432,
+        "median_ape_pct": 9.43,
+        "wape_pct": 13.82
+      },
+      "local_median": {
+        "mae_vnd_m2": 27230,
+        "median_ape_pct": 7.31,
+        "wape_pct": 11.61
+      },
+      "national_task_median": {
+        "mae_vnd_m2": 94369,
+        "median_ape_pct": 27.37,
+        "wape_pct": 40.22
+      }
+    },
+    "HCM": {
+      "ridge": {
+        "mae_vnd_m2": 13974,
+        "median_ape_pct": 12.63,
+        "wape_pct": 11.91
+      },
+      "local_median": {
+        "mae_vnd_m2": 14433,
+        "median_ape_pct": 11.27,
+        "wape_pct": 12.3
+      },
+      "national_task_median": {
+        "mae_vnd_m2": 39210,
+        "median_ape_pct": 23.96,
+        "wape_pct": 33.43
+      }
+    }
+  },
+  "fold_predictions": [
+    {
+      "source": "VN01",
+      "market": "HCM",
+      "item": "floor_tile_removal",
+      "actual": 50000.0,
+      "ridge": 38174.65,
+      "local_median": 40000.0,
+      "national_task_median": 41250.0
+    },
+    {
+      "source": "VN01",
+      "market": "HCM",
+      "item": "wall_tile_removal",
+      "actual": 50000.0,
+      "ridge": 40142.39,
+      "local_median": 40000.0,
+      "national_task_median": 41250.0
+    },
+    {
+      "source": "VN01",
+      "market": "HCM",
+      "item": "drop_ceiling",
+      "actual": 160000.0,
+      "ridge": 143461.24,
+      "local_median": 143750.0,
+      "national_task_median": 150000.0
+    },
+    {
+      "source": "VN01",
+      "market": "HCM",
+      "item": "gypsum_partition",
+      "actual": 300000.0,
+      "ridge": 267336.53,
+      "local_median": 267500.0,
+      "national_task_median": 275000.0
+    },
+    {
+      "source": "VN02",
+      "market": "HCM",
+      "item": "floor_tile_removal",
+      "actual": 40000.0,
+      "ridge": 39035.37,
+      "local_median": 40000.0,
+      "national_task_median": 43750.0
+    },
+    {
+      "source": "VN02",
+      "market": "HCM",
+      "item": "wall_tile_removal",
+      "actual": 40000.0,
+      "ridge": 41437.15,
+      "local_median": 40000.0,
+      "national_task_median": 42500.0
+    },
+    {
+      "source": "VN02",
+      "market": "HCM",
+      "item": "ceiling_removal",
+      "actual": 15000.0,
+      "ridge": 19784.66,
+      "local_median": 20750.0,
+      "national_task_median": 35000.0
+    },
+    {
+      "source": "VN02",
+      "market": "HCM",
+      "item": "thin_wall_removal",
+      "actual": 25000.0,
+      "ridge": 32019.65,
+      "local_median": 35000.0,
+      "national_task_median": 75000.0
+    },
+    {
+      "source": "VN02",
+      "market": "HCM",
+      "item": "thick_wall_removal",
+      "actual": 35000.0,
+      "ridge": 45080.02,
+      "local_median": 45000.0,
+      "national_task_median": 178750.0
+    },
+    {
+      "source": "VN02",
+      "market": "HCM",
+      "item": "thin_wall_build",
+      "actual": 193500.0,
+      "ridge": 198154.7,
+      "local_median": 196250.0,
+      "national_task_median": 235000.0
+    },
+    {
+      "source": "VN02",
+      "market": "HCM",
+      "item": "thick_wall_build",
+      "actual": 392500.0,
+      "ridge": 353352.67,
+      "local_median": 354250.0,
+      "national_task_median": 467500.0
+    },
+    {
+      "source": "VN02",
+      "market": "HCM",
+      "item": "interior_plaster",
+      "actual": 100000.0,
+      "ridge": 102965.06,
+      "local_median": 95000.0,
+      "national_task_median": 140000.0
+    },
+    {
+      "source": "VN02",
+      "market": "HCM",
+      "item": "exterior_plaster",
+      "actual": 100000.0,
+      "ridge": 106801.12,
+      "local_median": 100000.0,
+      "national_task_median": 132500.0
+    },
+    {
+      "source": "VN02",
+      "market": "HCM",
+      "item": "drop_ceiling",
+      "actual": 145000.0,
+      "ridge": 145841.34,
+      "local_median": 146250.0,
+      "national_task_median": 155000.0
+    },
+    {
+      "source": "VN02",
+      "market": "HCM",
+      "item": "gypsum_partition",
+      "actual": 240000.0,
+      "ridge": 282476.72,
+      "local_median": 287500.0,
+      "national_task_median": 280000.0
+    },
+    {
+      "source": "VN03",
+      "market": "HCM",
+      "item": "floor_tile_removal",
+      "actual": 25000.0,
+      "ridge": 40899.3,
+      "local_median": 40000.0,
+      "national_task_median": 43750.0
+    },
+    {
+      "source": "VN03",
+      "market": "HCM",
+      "item": "wall_tile_removal",
+      "actual": 35000.0,
+      "ridge": 42227.08,
+      "local_median": 40000.0,
+      "national_task_median": 42500.0
+    },
+    {
+      "source": "VN03",
+      "market": "HCM",
+      "item": "ceiling_removal",
+      "actual": 15000.0,
+      "ridge": 19785.17,
+      "local_median": 20750.0,
+      "national_task_median": 35000.0
+    },
+    {
+      "source": "VN03",
+      "market": "HCM",
+      "item": "thin_wall_removal",
+      "actual": 25000.0,
+      "ridge": 32020.36,
+      "local_median": 35000.0,
+      "national_task_median": 75000.0
+    },
+    {
+      "source": "VN03",
+      "market": "HCM",
+      "item": "thick_wall_removal",
+      "actual": 40000.0,
+      "ridge": 44101.85,
+      "local_median": 42500.0,
+      "national_task_median": 178750.0
+    },
+    {
+      "source": "VN03",
+      "market": "HCM",
+      "item": "thin_wall_build",
+      "actual": 175000.0,
+      "ridge": 200638.53,
+      "local_median": 196250.0,
+      "national_task_median": 235000.0
+    },
+    {
+      "source": "VN04",
+      "market": "HCM",
+      "item": "floor_tile_removal",
+      "actual": 45000.0,
+      "ridge": 38579.72,
+      "local_median": 40000.0,
+      "national_task_median": 41250.0
+    },
+    {
+      "source": "VN04",
+      "market": "HCM",
+      "item": "wall_tile_removal",
+      "actual": 42500.0,
+      "ridge": 41080.53,
+      "local_median": 40000.0,
+      "national_task_median": 41250.0
+    },
+    {
+      "source": "VN04",
+      "market": "HCM",
+      "item": "ceiling_removal",
+      "actual": 10000.0,
+      "ridge": 21147.13,
+      "local_median": 20750.0,
+      "national_task_median": 35000.0
+    },
+    {
+      "source": "VN04",
+      "market": "HCM",
+      "item": "thin_wall_removal",
+      "actual": 35000.0,
+      "ridge": 30531.03,
+      "local_median": 25000.0,
+      "national_task_median": 75000.0
+    },
+    {
+      "source": "VN04",
+      "market": "HCM",
+      "item": "thick_wall_removal",
+      "actual": 50000.0,
+      "ridge": 42507.45,
+      "local_median": 37500.0,
+      "national_task_median": 178750.0
+    },
+    {
+      "source": "VN04",
+      "market": "HCM",
+      "item": "drop_ceiling",
+      "actual": 135000.0,
+      "ridge": 147551.84,
+      "local_median": 147500.0,
+      "national_task_median": 155000.0
+    },
+    {
+      "source": "VN05",
+      "market": "HCM",
+      "item": "floor_tile_removal",
+      "actual": 45000.0,
+      "ridge": 38577.87,
+      "local_median": 40000.0,
+      "national_task_median": 41250.0
+    },
+    {
+      "source": "VN05",
+      "market": "HCM",
+      "item": "ceiling_removal",
+      "actual": 25000.0,
+      "ridge": 18187.12,
+      "local_median": 17000.0,
+      "national_task_median": 35000.0
+    },
+    {
+      "source": "VN05",
+      "market": "HCM",
+      "item": "thin_wall_build",
+      "actual": 185000.0,
+      "ridge": 199233.54,
+      "local_median": 196250.0,
+      "national_task_median": 235000.0
+    },
+    {
+      "source": "VN05",
+      "market": "HCM",
+      "item": "thick_wall_build",
+      "actual": 340000.0,
+      "ridge": 361734.95,
+      "local_median": 380000.0,
+      "national_task_median": 467500.0
+    },
+    {
+      "source": "VN05",
+      "market": "HCM",
+      "item": "interior_plaster",
+      "actual": 90000.0,
+      "ridge": 104746.85,
+      "local_median": 100000.0,
+      "national_task_median": 140000.0
+    },
+    {
+      "source": "VN05",
+      "market": "HCM",
+      "item": "exterior_plaster",
+      "actual": 100000.0,
+      "ridge": 106779.07,
+      "local_median": 100000.0,
+      "national_task_median": 132500.0
+    },
+    {
+      "source": "VN06",
+      "market": "HCM",
+      "item": "floor_tile_removal",
+      "actual": 42500.0,
+      "ridge": 38789.46,
+      "local_median": 40000.0,
+      "national_task_median": 42500.0
+    },
+    {
+      "source": "VN06",
+      "market": "HCM",
+      "item": "ceiling_removal",
+      "actual": 35000.0,
+      "ridge": 17202.19,
+      "local_median": 17000.0,
+      "national_task_median": 35000.0
+    },
+    {
+      "source": "VN06",
+      "market": "HCM",
+      "item": "thin_wall_removal",
+      "actual": 47500.0,
+      "ridge": 29231.71,
+      "local_median": 25000.0,
+      "national_task_median": 68750.0
+    },
+    {
+      "source": "VN06",
+      "market": "HCM",
+      "item": "thin_wall_build",
+      "actual": 235000.0,
+      "ridge": 193372.42,
+      "local_median": 194250.0,
+      "national_task_median": 222500.0
+    },
+    {
+      "source": "VN06",
+      "market": "HCM",
+      "item": "thick_wall_build",
+      "actual": 435000.0,
+      "ridge": 347251.68,
+      "local_median": 354250.0,
+      "national_task_median": 453750.0
+    },
+    {
+      "source": "VN06",
+      "market": "HCM",
+      "item": "interior_plaster",
+      "actual": 165000.0,
+      "ridge": 94775.93,
+      "local_median": 95000.0,
+      "national_task_median": 125000.0
+    },
+    {
+      "source": "VN06",
+      "market": "HCM",
+      "item": "drop_ceiling",
+      "actual": 150000.0,
+      "ridge": 144956.95,
+      "local_median": 143750.0,
+      "national_task_median": 155000.0
+    },
+    {
+      "source": "VN07",
+      "market": "HCM",
+      "item": "floor_tile_removal",
+      "actual": 35000.0,
+      "ridge": 39546.75,
+      "local_median": 40000.0,
+      "national_task_median": 43750.0
+    },
+    {
+      "source": "VN07",
+      "market": "HCM",
+      "item": "wall_tile_removal",
+      "actual": 40000.0,
+      "ridge": 41423.46,
+      "local_median": 40000.0,
+      "national_task_median": 42500.0
+    },
+    {
+      "source": "VN07",
+      "market": "HCM",
+      "item": "ceiling_removal",
+      "actual": 22500.0,
+      "ridge": 18501.1,
+      "local_median": 17000.0,
+      "national_task_median": 35000.0
+    },
+    {
+      "source": "VN07",
+      "market": "HCM",
+      "item": "thin_wall_removal",
+      "actual": 35000.0,
+      "ridge": 30523.36,
+      "local_median": 25000.0,
+      "national_task_median": 75000.0
+    },
+    {
+      "source": "VN07",
+      "market": "HCM",
+      "item": "thick_wall_removal",
+      "actual": 55000.0,
+      "ridge": 41834.04,
+      "local_median": 37500.0,
+      "national_task_median": 178750.0
+    },
+    {
+      "source": "VN07",
+      "market": "HCM",
+      "item": "thin_wall_build",
+      "actual": 222500.0,
+      "ridge": 194702.67,
+      "local_median": 194250.0,
+      "national_task_median": 235000.0
+    },
+    {
+      "source": "VN07",
+      "market": "HCM",
+      "item": "thick_wall_build",
+      "actual": 407500.0,
+      "ridge": 351044.11,
+      "local_median": 354250.0,
+      "national_task_median": 467500.0
+    },
+    {
+      "source": "VN07",
+      "market": "HCM",
+      "item": "interior_plaster",
+      "actual": 110000.0,
+      "ridge": 101324.37,
+      "local_median": 95000.0,
+      "national_task_median": 140000.0
+    },
+    {
+      "source": "VN07",
+      "market": "HCM",
+      "item": "exterior_plaster",
+      "actual": 132500.0,
+      "ridge": 100998.6,
+      "local_median": 100000.0,
+      "national_task_median": 112500.0
+    },
+    {
+      "source": "VN07",
+      "market": "HCM",
+      "item": "gypsum_partition",
+      "actual": 320000.0,
+      "ridge": 263092.46,
+      "local_median": 267500.0,
+      "national_task_median": 275000.0
+    },
+    {
+      "source": "VN08",
+      "market": "HCM",
+      "item": "floor_tile_removal",
+      "actual": 35000.0,
+      "ridge": 39556.55,
+      "local_median": 40000.0,
+      "national_task_median": 43750.0
+    },
+    {
+      "source": "VN08",
+      "market": "HCM",
+      "item": "wall_tile_removal",
+      "actual": 40000.0,
+      "ridge": 41438.06,
+      "local_median": 40000.0,
+      "national_task_median": 42500.0
+    },
+    {
+      "source": "VN08",
+      "market": "HCM",
+      "item": "ceiling_removal",
+      "actual": 19000.0,
+      "ridge": 19030.66,
+      "local_median": 18750.0,
+      "national_task_median": 35000.0
+    },
+    {
+      "source": "VN08",
+      "market": "HCM",
+      "item": "thin_wall_removal",
+      "actual": 25000.0,
+      "ridge": 32020.35,
+      "local_median": 35000.0,
+      "national_task_median": 75000.0
+    },
+    {
+      "source": "VN08",
+      "market": "HCM",
+      "item": "thick_wall_removal",
+      "actual": 35000.0,
+      "ridge": 45081.18,
+      "local_median": 45000.0,
+      "national_task_median": 178750.0
+    },
+    {
+      "source": "VN08",
+      "market": "HCM",
+      "item": "thin_wall_build",
+      "actual": 190000.0,
+      "ridge": 198606.71,
+      "local_median": 196250.0,
+      "national_task_median": 235000.0
+    },
+    {
+      "source": "VN08",
+      "market": "HCM",
+      "item": "thick_wall_build",
+      "actual": 341000.0,
+      "ridge": 361632.03,
+      "local_median": 380000.0,
+      "national_task_median": 467500.0
+    },
+    {
+      "source": "VN08",
+      "market": "HCM",
+      "item": "interior_plaster",
+      "actual": 85000.0,
+      "ridge": 105757.26,
+      "local_median": 100000.0,
+      "national_task_median": 140000.0
+    },
+    {
+      "source": "VN08",
+      "market": "HCM",
+      "item": "exterior_plaster",
+      "actual": 95000.0,
+      "ridge": 107888.36,
+      "local_median": 100000.0,
+      "national_task_median": 132500.0
+    },
+    {
+      "source": "VN08",
+      "market": "HCM",
+      "item": "drop_ceiling",
+      "actual": 140000.0,
+      "ridge": 146689.32,
+      "local_median": 147500.0,
+      "national_task_median": 155000.0
+    },
+    {
+      "source": "VN08",
+      "market": "HCM",
+      "item": "gypsum_partition",
+      "actual": 260000.0,
+      "ridge": 276999.2,
+      "local_median": 287500.0,
+      "national_task_median": 280000.0
+    },
+    {
+      "source": "VN09",
+      "market": "HCM",
+      "item": "floor_tile_removal",
+      "actual": 40000.0,
+      "ridge": 39032.71,
+      "local_median": 40000.0,
+      "national_task_median": 43750.0
+    },
+    {
+      "source": "VN09",
+      "market": "HCM",
+      "item": "thin_wall_build",
+      "actual": 195000.0,
+      "ridge": 197948.55,
+      "local_median": 195500.0,
+      "national_task_median": 235000.0
+    },
+    {
+      "source": "VN09",
+      "market": "HCM",
+      "item": "thick_wall_build",
+      "actual": 275000.0,
+      "ridge": 374604.22,
+      "local_median": 380000.0,
+      "national_task_median": 467500.0
+    },
+    {
+      "source": "VN10",
+      "market": "HCM",
+      "item": "floor_tile_removal",
+      "actual": 40000.0,
+      "ridge": 39034.39,
+      "local_median": 40000.0,
+      "national_task_median": 43750.0
+    },
+    {
+      "source": "VN10",
+      "market": "HCM",
+      "item": "wall_tile_removal",
+      "actual": 40000.0,
+      "ridge": 41435.67,
+      "local_median": 40000.0,
+      "national_task_median": 42500.0
+    },
+    {
+      "source": "VN10",
+      "market": "HCM",
+      "item": "thin_wall_removal",
+      "actual": 25000.0,
+      "ridge": 32018.5,
+      "local_median": 35000.0,
+      "national_task_median": 75000.0
+    },
+    {
+      "source": "VN10",
+      "market": "HCM",
+      "item": "thick_wall_removal",
+      "actual": 35000.0,
+      "ridge": 45078.14,
+      "local_median": 45000.0,
+      "national_task_median": 178750.0
+    },
+    {
+      "source": "VN10",
+      "market": "HCM",
+      "item": "thin_wall_build",
+      "actual": 200000.0,
+      "ridge": 197339.86,
+      "local_median": 194250.0,
+      "national_task_median": 235000.0
+    },
+    {
+      "source": "VN10",
+      "market": "HCM",
+      "item": "interior_plaster",
+      "actual": 87500.0,
+      "ridge": 105247.12,
+      "local_median": 100000.0,
+      "national_task_median": 140000.0
+    },
+    {
+      "source": "VN10",
+      "market": "HCM",
+      "item": "exterior_plaster",
+      "actual": 100000.0,
+      "ridge": 106795.79,
+      "local_median": 100000.0,
+      "national_task_median": 132500.0
+    },
+    {
+      "source": "VN10",
+      "market": "HCM",
+      "item": "drop_ceiling",
+      "actual": 142500.0,
+      "ridge": 146253.03,
+      "local_median": 147500.0,
+      "national_task_median": 155000.0
+    },
+    {
+      "source": "VN10",
+      "market": "HCM",
+      "item": "gypsum_partition",
+      "actual": 275000.0,
+      "ridge": 273189.5,
+      "local_median": 280000.0,
+      "national_task_median": 280000.0
+    },
+    {
+      "source": "VN11",
+      "market": "HCM",
+      "item": "floor_tile_removal",
+      "actual": 37500.0,
+      "ridge": 39280.0,
+      "local_median": 40000.0,
+      "national_task_median": 43750.0
+    },
+    {
+      "source": "VN11",
+      "market": "HCM",
+      "item": "wall_tile_removal",
+      "actual": 42500.0,
+      "ridge": 41074.74,
+      "local_median": 40000.0,
+      "national_task_median": 41250.0
+    },
+    {
+      "source": "VN11",
+      "market": "HCM",
+      "item": "thin_wall_removal",
+      "actual": 35000.0,
+      "ridge": 30526.71,
+      "local_median": 25000.0,
+      "national_task_median": 75000.0
+    },
+    {
+      "source": "VN11",
+      "market": "HCM",
+      "item": "thick_wall_removal",
+      "actual": 57500.0,
+      "ridge": 41534.59,
+      "local_median": 37500.0,
+      "national_task_median": 177500.0
+    },
+    {
+      "source": "VN11",
+      "market": "HCM",
+      "item": "thin_wall_build",
+      "actual": 197500.0,
+      "ridge": 197615.1,
+      "local_median": 194250.0,
+      "national_task_median": 235000.0
+    },
+    {
+      "source": "VN11",
+      "market": "HCM",
+      "item": "thick_wall_build",
+      "actual": 367500.0,
+      "ridge": 357106.24,
+      "local_median": 366750.0,
+      "national_task_median": 467500.0
+    },
+    {
+      "source": "VN11",
+      "market": "HCM",
+      "item": "interior_plaster",
+      "actual": 100000.0,
+      "ridge": 102938.45,
+      "local_median": 95000.0,
+      "national_task_median": 140000.0
+    },
+    {
+      "source": "VN11",
+      "market": "HCM",
+      "item": "exterior_plaster",
+      "actual": 112500.0,
+      "ridge": 104320.96,
+      "local_median": 100000.0,
+      "national_task_median": 132500.0
+    },
+    {
+      "source": "VN11",
+      "market": "HCM",
+      "item": "drop_ceiling",
+      "actual": 155000.0,
+      "ridge": 144213.04,
+      "local_median": 143750.0,
+      "national_task_median": 150000.0
+    },
+    {
+      "source": "VN12",
+      "market": "HN",
+      "item": "floor_tile_removal",
+      "actual": 125000.0,
+      "ridge": 82913.84,
+      "local_median": 90000.0,
+      "national_task_median": 41250.0
+    },
+    {
+      "source": "VN12",
+      "market": "HN",
+      "item": "ceiling_removal",
+      "actual": 85000.0,
+      "ridge": 43685.83,
+      "local_median": 43750.0,
+      "national_task_median": 35000.0
+    },
+    {
+      "source": "VN12",
+      "market": "HN",
+      "item": "thin_wall_removal",
+      "actual": 230000.0,
+      "ridge": 173182.13,
+      "local_median": 195000.0,
+      "national_task_median": 41250.0
+    },
+    {
+      "source": "VN12",
+      "market": "HN",
+      "item": "thick_wall_removal",
+      "actual": 400000.0,
+      "ridge": 337810.93,
+      "local_median": 355000.0,
+      "national_task_median": 56250.0
+    },
+    {
+      "source": "VN12",
+      "market": "HN",
+      "item": "thin_wall_build",
+      "actual": 450000.0,
+      "ridge": 306717.81,
+      "local_median": 301250.0,
+      "national_task_median": 222500.0
+    },
+    {
+      "source": "VN12",
+      "market": "HN",
+      "item": "thick_wall_build",
+      "actual": 850000.0,
+      "ridge": 528351.2,
+      "local_median": 530000.0,
+      "national_task_median": 421250.0
+    },
+    {
+      "source": "VN12",
+      "market": "HN",
+      "item": "interior_plaster",
+      "actual": 150000.0,
+      "ridge": 151741.47,
+      "local_median": 150000.0,
+      "national_task_median": 125000.0
+    },
+    {
+      "source": "VN13",
+      "market": "HN",
+      "item": "floor_tile_removal",
+      "actual": 95000.0,
+      "ridge": 90709.18,
+      "local_median": 90000.0,
+      "national_task_median": 41250.0
+    },
+    {
+      "source": "VN13",
+      "market": "HN",
+      "item": "wall_tile_removal",
+      "actual": 95000.0,
+      "ridge": 100228.3,
+      "local_median": 100000.0,
+      "national_task_median": 41250.0
+    },
+    {
+      "source": "VN13",
+      "market": "HN",
+      "item": "ceiling_removal",
+      "actual": 45000.0,
+      "ridge": 48521.67,
+      "local_median": 43750.0,
+      "national_task_median": 35000.0
+    },
+    {
+      "source": "VN13",
+      "market": "HN",
+      "item": "thin_wall_removal",
+      "actual": 195000.0,
+      "ridge": 178016.35,
+      "local_median": 195000.0,
+      "national_task_median": 41250.0
+    },
+    {
+      "source": "VN13",
+      "market": "HN",
+      "item": "thick_wall_removal",
+      "actual": 355000.0,
+      "ridge": 345998.64,
+      "local_median": 355000.0,
+      "national_task_median": 56250.0
+    },
+    {
+      "source": "VN13",
+      "market": "HN",
+      "item": "thin_wall_build",
+      "actual": 335000.0,
+      "ridge": 322095.49,
+      "local_median": 301250.0,
+      "national_task_median": 222500.0
+    },
+    {
+      "source": "VN13",
+      "market": "HN",
+      "item": "thick_wall_build",
+      "actual": 550000.0,
+      "ridge": 575887.05,
+      "local_median": 530000.0,
+      "national_task_median": 421250.0
+    },
+    {
+      "source": "VN13",
+      "market": "HN",
+      "item": "interior_plaster",
+      "actual": 165000.0,
+      "ridge": 149437.9,
+      "local_median": 150000.0,
+      "national_task_median": 125000.0
+    },
+    {
+      "source": "VN13",
+      "market": "HN",
+      "item": "exterior_plaster",
+      "actual": 185000.0,
+      "ridge": 158808.44,
+      "local_median": 160000.0,
+      "national_task_median": 112500.0
+    },
+    {
+      "source": "VN13",
+      "market": "HN",
+      "item": "drop_ceiling",
+      "actual": 185000.0,
+      "ridge": 178505.02,
+      "local_median": 180000.0,
+      "national_task_median": 150000.0
+    },
+    {
+      "source": "VN13",
+      "market": "HN",
+      "item": "gypsum_partition",
+      "actual": 285000.0,
+      "ridge": 281901.83,
+      "local_median": 277500.0,
+      "national_task_median": 275000.0
+    },
+    {
+      "source": "VN14",
+      "market": "HN",
+      "item": "floor_tile_removal",
+      "actual": 65000.0,
+      "ridge": 102674.81,
+      "local_median": 95000.0,
+      "national_task_median": 41250.0
+    },
+    {
+      "source": "VN14",
+      "market": "HN",
+      "item": "ceiling_removal",
+      "actual": 42500.0,
+      "ridge": 48997.14,
+      "local_median": 45000.0,
+      "national_task_median": 35000.0
+    },
+    {
+      "source": "VN14",
+      "market": "HN",
+      "item": "thin_wall_removal",
+      "actual": 102500.0,
+      "ridge": 197948.73,
+      "local_median": 195000.0,
+      "national_task_median": 41250.0
+    },
+    {
+      "source": "VN14",
+      "market": "HN",
+      "item": "thin_wall_build",
+      "actual": 302500.0,
+      "ridge": 327662.19,
+      "local_median": 312500.0,
+      "national_task_median": 222500.0
+    },
+    {
+      "source": "VN14",
+      "market": "HN",
+      "item": "interior_plaster",
+      "actual": 140000.0,
+      "ridge": 153585.2,
+      "local_median": 150000.0,
+      "national_task_median": 125000.0
+    },
+    {
+      "source": "VN15",
+      "market": "HN",
+      "item": "floor_tile_removal",
+      "actual": 90000.0,
+      "ridge": 92360.02,
+      "local_median": 95000.0,
+      "national_task_median": 41250.0
+    },
+    {
+      "source": "VN15",
+      "market": "HN",
+      "item": "wall_tile_removal",
+      "actual": 90000.0,
+      "ridge": 102941.21,
+      "local_median": 102500.0,
+      "national_task_median": 41250.0
+    },
+    {
+      "source": "VN15",
+      "market": "HN",
+      "item": "ceiling_removal",
+      "actual": 35000.0,
+      "ridge": 50581.7,
+      "local_median": 45000.0,
+      "national_task_median": 35000.0
+    },
+    {
+      "source": "VN15",
+      "market": "HN",
+      "item": "thin_wall_removal",
+      "actual": 195000.0,
+      "ridge": 178059.66,
+      "local_median": 195000.0,
+      "national_task_median": 41250.0
+    },
+    {
+      "source": "VN15",
+      "market": "HN",
+      "item": "thick_wall_removal",
+      "actual": 300000.0,
+      "ridge": 357760.67,
+      "local_median": 355000.0,
+      "national_task_median": 56250.0
+    },
+    {
+      "source": "VN15",
+      "market": "HN",
+      "item": "thin_wall_build",
+      "actual": 300000.0,
+      "ridge": 328074.68,
+      "local_median": 313750.0,
+      "national_task_median": 222500.0
+    },
+    {
+      "source": "VN15",
+      "market": "HN",
+      "item": "thick_wall_build",
+      "actual": 500000.0,
+      "ridge": 586965.05,
+      "local_median": 550000.0,
+      "national_task_median": 421250.0
+    },
+    {
+      "source": "VN15",
+      "market": "HN",
+      "item": "interior_plaster",
+      "actual": 150000.0,
+      "ridge": 151835.96,
+      "local_median": 150000.0,
+      "national_task_median": 125000.0
+    },
+    {
+      "source": "VN15",
+      "market": "HN",
+      "item": "exterior_plaster",
+      "actual": 170000.0,
+      "ridge": 163307.45,
+      "local_median": 160000.0,
+      "national_task_median": 112500.0
+    },
+    {
+      "source": "VN15",
+      "market": "HN",
+      "item": "drop_ceiling",
+      "actual": 180000.0,
+      "ridge": 179773.0,
+      "local_median": 182500.0,
+      "national_task_median": 150000.0
+    },
+    {
+      "source": "VN15",
+      "market": "HN",
+      "item": "gypsum_partition",
+      "actual": 275000.0,
+      "ridge": 284483.72,
+      "local_median": 282500.0,
+      "national_task_median": 280000.0
+    },
+    {
+      "source": "VN16",
+      "market": "HN",
+      "item": "ceiling_removal",
+      "actual": 40000.0,
+      "ridge": 49478.56,
+      "local_median": 45000.0,
+      "national_task_median": 35000.0
+    },
+    {
+      "source": "VN16",
+      "market": "HN",
+      "item": "thin_wall_removal",
+      "actual": 190000.0,
+      "ridge": 178806.46,
+      "local_median": 195000.0,
+      "national_task_median": 41250.0
+    },
+    {
+      "source": "VN16",
+      "market": "HN",
+      "item": "thick_wall_removal",
+      "actual": 320000.0,
+      "ridge": 353207.27,
+      "local_median": 355000.0,
+      "national_task_median": 56250.0
+    },
+    {
+      "source": "VN16",
+      "market": "HN",
+      "item": "thin_wall_build",
+      "actual": 300000.0,
+      "ridge": 328046.1,
+      "local_median": 313750.0,
+      "national_task_median": 222500.0
+    },
+    {
+      "source": "VN16",
+      "market": "HN",
+      "item": "thick_wall_build",
+      "actual": 530000.0,
+      "ridge": 580210.11,
+      "local_median": 550000.0,
+      "national_task_median": 421250.0
+    },
+    {
+      "source": "VN16",
+      "market": "HN",
+      "item": "interior_plaster",
+      "actual": 150000.0,
+      "ridge": 151822.74,
+      "local_median": 150000.0,
+      "national_task_median": 125000.0
+    },
+    {
+      "source": "VN16",
+      "market": "HN",
+      "item": "exterior_plaster",
+      "actual": 160000.0,
+      "ridge": 166525.39,
+      "local_median": 170000.0,
+      "national_task_median": 112500.0
+    },
+    {
+      "source": "VN16",
+      "market": "HN",
+      "item": "drop_ceiling",
+      "actual": 180000.0,
+      "ridge": 179749.67,
+      "local_median": 182500.0,
+      "national_task_median": 150000.0
+    },
+    {
+      "source": "VN16",
+      "market": "HN",
+      "item": "gypsum_partition",
+      "actual": 280000.0,
+      "ridge": 283193.32,
+      "local_median": 280000.0,
+      "national_task_median": 275000.0
+    },
+    {
+      "source": "VN17",
+      "market": "HN",
+      "item": "wall_tile_removal",
+      "actual": 110000.0,
+      "ridge": 93347.79,
+      "local_median": 92500.0,
+      "national_task_median": 41250.0
+    },
+    {
+      "source": "VN17",
+      "market": "HN",
+      "item": "ceiling_removal",
+      "actual": 55000.0,
+      "ridge": 46936.19,
+      "local_median": 43750.0,
+      "national_task_median": 35000.0
+    },
+    {
+      "source": "VN17",
+      "market": "HN",
+      "item": "thin_wall_removal",
+      "actual": 195000.0,
+      "ridge": 177978.04,
+      "local_median": 195000.0,
+      "national_task_median": 41250.0
+    },
+    {
+      "source": "VN17",
+      "market": "HN",
+      "item": "thick_wall_removal",
+      "actual": 395000.0,
+      "ridge": 338715.01,
+      "local_median": 355000.0,
+      "national_task_median": 56250.0
+    },
+    {
+      "source": "VN17",
+      "market": "HN",
+      "item": "thin_wall_build",
+      "actual": 325000.0,
+      "ridge": 323635.33,
+      "local_median": 301250.0,
+      "national_task_median": 222500.0
+    },
+    {
+      "source": "VN17",
+      "market": "HN",
+      "item": "thick_wall_build",
+      "actual": 580000.0,
+      "ridge": 569750.68,
+      "local_median": 530000.0,
+      "national_task_median": 421250.0
+    },
+    {
+      "source": "VN17",
+      "market": "HN",
+      "item": "interior_plaster",
+      "actual": 185000.0,
+      "ridge": 146620.49,
+      "local_median": 150000.0,
+      "national_task_median": 125000.0
+    },
+    {
+      "source": "VN17",
+      "market": "HN",
+      "item": "drop_ceiling",
+      "actual": 205000.0,
+      "ridge": 174013.76,
+      "local_median": 180000.0,
+      "national_task_median": 150000.0
+    },
+    {
+      "source": "VN17",
+      "market": "HN",
+      "item": "gypsum_partition",
+      "actual": 370000.0,
+      "ridge": 264346.21,
+      "local_median": 277500.0,
+      "national_task_median": 275000.0
+    },
+    {
+      "source": "VN18",
+      "market": "HN",
+      "item": "ceiling_removal",
+      "actual": 45000.0,
+      "ridge": 48536.97,
+      "local_median": 43750.0,
+      "national_task_median": 35000.0
+    },
+    {
+      "source": "VN18",
+      "market": "HN",
+      "item": "thin_wall_removal",
+      "actual": 195000.0,
+      "ridge": 178072.49,
+      "local_median": 195000.0,
+      "national_task_median": 41250.0
+    },
+    {
+      "source": "VN18",
+      "market": "HN",
+      "item": "thick_wall_removal",
+      "actual": 355000.0,
+      "ridge": 346129.2,
+      "local_median": 355000.0,
+      "national_task_median": 56250.0
+    },
+    {
+      "source": "VN18",
+      "market": "HN",
+      "item": "thin_wall_build",
+      "actual": 285000.0,
+      "ridge": 330878.08,
+      "local_median": 313750.0,
+      "national_task_median": 222500.0
+    },
+    {
+      "source": "VN18",
+      "market": "HN",
+      "item": "thick_wall_build",
+      "actual": 504000.0,
+      "ridge": 586095.58,
+      "local_median": 550000.0,
+      "national_task_median": 421250.0
+    },
+    {
+      "source": "VN18",
+      "market": "HN",
+      "item": "interior_plaster",
+      "actual": 125000.0,
+      "ridge": 156469.48,
+      "local_median": 150000.0,
+      "national_task_median": 140000.0
+    },
+    {
+      "source": "VN18",
+      "market": "HN",
+      "item": "exterior_plaster",
+      "actual": 145000.0,
+      "ridge": 171988.15,
+      "local_median": 170000.0,
+      "national_task_median": 112500.0
+    },
+    {
+      "source": "VN18",
+      "market": "HN",
+      "item": "drop_ceiling",
+      "actual": 150000.0,
+      "ridge": 188009.3,
+      "local_median": 182500.0,
+      "national_task_median": 155000.0
+    },
+    {
+      "source": "VN18",
+      "market": "HN",
+      "item": "gypsum_partition",
+      "actual": 220000.0,
+      "ridge": 300509.55,
+      "local_median": 282500.0,
+      "national_task_median": 280000.0
+    }
+  ]
+}
